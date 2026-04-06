@@ -1,0 +1,12 @@
+# Credentials - NEVER commit these
+token_cache.json
+
+# Runtime outputs
+activity.log
+latest_results.html
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
